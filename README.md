@@ -4,7 +4,7 @@
 
 An example [Hapi](https://hapi.dev/) application that can be deployed to **Hostman Cloud Apps** with no configuration.
 
-:tada: [Demo]()
+:tada: [Demo](https://hostman-cloud-app-example-hapi-0814.hostman.dev/)
 
 :rocket: [Create your App](https://hostman.cloud/my/apps/create)
 
